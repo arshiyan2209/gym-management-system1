@@ -1,0 +1,9 @@
+name = "gymos-private-photos"
+main = "photos.ts"
+compatibility_date = "2026-01-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = false
+[[r2_buckets]]
+binding = "PHOTOS"
+bucket_name = "gymos-private-member-photos"
+remote = false

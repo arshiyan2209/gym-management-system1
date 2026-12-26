@@ -1,0 +1,102 @@
+.private .desk-content:has(.analytics) {
+  max-width: 1240px;
+  min-width: 0;
+}
+.analytics,
+.analytics section {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+}
+.analytics {
+  margin-block: 26px;
+  font-variant-numeric: tabular-nums;
+}
+.analytics .card {
+  padding: 18px;
+  min-width: 0;
+}
+.analytics dl,
+.a-plots {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(min(185px, 100%), 1fr));
+}
+.a-plots {
+  grid-template-columns: repeat(auto-fit, minmax(min(405px, 100%), 1fr));
+}
+.analytics dt,
+.analytics p {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+.analytics dd {
+  font-size: 1.45rem;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+  margin: 6px 0 0;
+}
+.analytics h3 {
+  font-size: 1rem;
+  font-weight: 650;
+}
+.analytics summary {
+  cursor: pointer;
+  color: var(--primary);
+  font-weight: 600;
+}
+.analytics form,
+.a-controls {
+  display: flex;
+  align-items: end;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.analytics form label {
+  display: grid;
+  gap: 6px;
+  font-size: 0.85rem;
+  max-width: 100%;
+}
+.analytics input:not([type="checkbox"]),
+.analytics select {
+  padding: 9px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  min-width: 0;
+  max-width: 100%;
+}
+.a-controls {
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.875rem;
+}
+.a-scroll {
+  overflow: auto;
+}
+.analytics table {
+  width: 100%;
+  white-space: nowrap;
+  font-size: 0.85rem;
+}
+.analytics td,
+.analytics th {
+  padding: 12px 8px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+.a-plan {
+  display: grid;
+  grid-template-columns: 1fr 2fr auto;
+  gap: 14px;
+  align-items: center;
+  overflow-wrap: anywhere;
+}
+.a-plan progress {
+  width: 100%;
+  accent-color: var(--primary);
+}
+.analytics details p {
+  margin: 12px 0;
+}

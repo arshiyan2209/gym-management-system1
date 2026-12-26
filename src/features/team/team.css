@@ -1,0 +1,53 @@
+.team {
+  margin-block: 16px;
+  padding: 18px;
+  overflow-wrap: anywhere;
+}
+.team summary {
+  font-weight: 650;
+  cursor: pointer;
+  color: var(--primary);
+}
+.team details,
+.team section,
+.team form,
+.team h3,
+.team p {
+  margin-block: 14px;
+}
+.team form,
+.team fieldset {
+  display: flex;
+  gap: 14px;
+  align-items: end;
+  flex-wrap: wrap;
+}
+.team label {
+  font-size: 0.875rem;
+  max-width: 100%;
+}
+.team select,
+.team input:not([type="checkbox"]) {
+  display: block;
+  margin-top: 6px;
+  border: 1px solid var(--line);
+  padding: 9px;
+  border-radius: 8px;
+  max-width: 100%;
+  min-width: 0;
+}
+.team details {
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.team p {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+.team h3 {
+  font-weight: 650;
+}
+.team [role="alert"] {
+  color: #b33c33;
+}

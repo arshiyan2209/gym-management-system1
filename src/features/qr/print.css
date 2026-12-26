@@ -1,0 +1,17 @@
+@media print {
+  body:has(.member-pass) *:not(:has(.member-pass)):not(.member-pass) {
+    display: none !important;
+  }
+  body:has(.member-pass) *:has(.member-pass) {
+    display: block !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+  .member-pass {
+    width: 85mm !important;
+    max-width: none !important;
+    height: auto;
+  }
+}

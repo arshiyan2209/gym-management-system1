@@ -1,0 +1,23 @@
+{
+  "id": "/",
+  "name": "GymOS Gym Management",
+  "short_name": "GymOS",
+  "description": "Manage your gym, members and branch operations.",
+  "display": "standalone",
+  "scope": "/",
+  "start_url": "/dashboard",
+  "background_color": "#ffffff",
+  "theme_color": "#00875d",
+  "icons": [
+    {
+      "src": "/gym-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/gym-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
